@@ -1,3 +1,5 @@
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2FPinkieSwirl%2FAPC.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2FPinkieSwirl%2FAPC?ref=badge_shield)
+
 APC: Android (Unlock) Pattern Classifier
 ========================================
 
@@ -158,6 +160,9 @@ ID    Feature                                       Example for 3x3 Grid (Min. .
 ### License
 
 **APC: Android (Unlock) Pattern Classifier** is licensed under the MIT license. Refer to [docs/LICENSE](docs/LICENSE) for more information.
+
+
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2FPinkieSwirl%2FAPC.svg?type=large)](https://app.fossa.com/projects/git%2Bgithub.com%2FPinkieSwirl%2FAPC?ref=badge_large)
 
 ### Contact
 Visit our [website](https://www.mobsec.rub.de) and follow us on [Twitter](https://twitter.com/hgi_bochum). If you are interested in passwords, consider to contribute and to attend the [International Conference on Passwords (PASSWORDS)](https://passwordscon.org).
